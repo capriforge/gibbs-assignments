@@ -1,0 +1,230 @@
+Mathematical Excursions - Homework Answer Keys
+Chapters 3, 7, and 9
+
+======================================================================
+Chapter 3 Homework: Consumer Credit
+Ch03_Consumer_Credit_Homework_QTI.zip
+======================================================================
+01. [3.1] A guitar costs $2,400. A buyer pays 15% down and makes 24 monthly payments of $94.50. What is the finance charge?
+    Correct answer: $228.00
+
+02. [3.1] A layaway TV costs $2,045.15. The buyer makes 6 monthly payments of $361. What is the layaway fee?
+    Correct answer: $120.85
+
+03. [3.1] In a credit agreement, what is the person who borrows the money called?
+    Correct answer: The debtor
+
+04. [3.2] A $6,000 loan for 2 years at 7% APR has a table factor of $44.77 per $1,000. What is the monthly payment?
+    Correct answer: $268.62
+
+05. [3.2] A borrower makes 24 monthly payments of $268.62 on a $6,000 loan. What is the finance charge?
+    Correct answer: $446.88
+
+06. [3.2] A payday loan lets you borrow $800 for 30 days for a $90 fee. Use APR ≈ (fee ÷ loan) × (365 ÷ days). What is the APR?
+    Correct answer: About 137%
+
+07. [3.3A] An unsubsidized student loan of $8,000 has a 5.5% APR. No payments are made for 4.5 years. How much interest accrues?
+    Correct answer: $1,980.00
+
+08. [3.3A] The same $8,000 loan at 5.5% APR is subsidized instead. How much interest does the student owe for the 4.5 years in school?
+    Correct answer: $0
+
+09. [3.3A] Which student loan type has the government pay the interest while the student is in school?
+    Correct answer: A subsidized loan
+
+10. [3.3B] A student has two federal loans: $10,700 at 5% and $8,000 at 3.8%. They are combined into one consolidation loan. What is the new balance?
+    Correct answer: $18,700
+
+11. [3.3B] For the same two loans ($10,700 at 5% and $8,000 at 3.8%), the weighted average rate is rounded UP to the next 1/8%. What rate is used for the consolidation loan?
+    Correct answer: 4.5%
+
+12. [3.3B] A consolidation loan is $18,700 at 4.5% for 15 years. The payment is $143.05 a month. What is the total interest paid over the life of the loan?
+    Correct answer: $7,049
+
+13. [3.4] Claude pays $350 a month on a loan. Given P × r = $122.92 and 12 ln(1 + r) = 0.05886, use t = [ln M − ln(M − P r)] ÷ [12 ln(1 + r)]. About how many years does it take to pay off the loan?
+    Correct answer: About 7.35 years
+
+14. [3.4] A cubic regression equation y = −0.00913x³ − 0.12496x² − 2.31053x + 100.019 gives a balance in thousands of dollars at year x. What is the predicted balance at x = 7?
+    Correct answer: About $74,591
+
+15. [3.4] In the loan length formula t = [ln M − ln(M − P r)] ÷ [12 ln(1 + r)], why must M be greater than P × r?
+    Correct answer: The monthly payment must cover the monthly interest, or the balance will grow.
+
+16. [3.5] A 30-day credit card cycle has balances of $400 for 10 days and $700 for 20 days. The APR is 18%, so the monthly rate is 1.5%. What is the finance charge?
+    Correct answer: $9.00
+
+17. [3.5] A credit card has a 24% APR and an average daily balance of $600. What is the finance charge for the month?
+    Correct answer: $12.00
+
+18. [3.5] Frank reports his credit card lost before any false charges are made. How much is Frank liable for?
+    Correct answer: $0
+
+19. [3.6] A statement shows: previous balance $620.00, payments $150.00, purchases $240.00, late fees $0.00, finance charge $7.05. What is the new balance?
+    Correct answer: $717.05
+
+20. [3.6] A credit card has a $4,000 credit limit and a new balance of $717.05. What is the available credit?
+    Correct answer: $3,282.95
+
+21. [3.6] On a spreadsheet, A2 is the previous balance, B2 is payments, C2 is purchases, D2 is late fees, and E2 is the finance charge. Which formula gives the new balance?
+    Correct answer: =A2−B2+C2+D2+E2
+
+22. [3.7] Credit calendar for 1–30 June: previous balance $600 for days 1–9; purchase $200 on June 10; payment $300 on June 20. The monthly rate is 1.5%. What is the finance charge?
+    Correct answer: $9.45
+
+23. [3.7] A billing cycle runs 1–31 May with balances of $400 for 19 days and $700 for 12 days. The monthly rate is 1.2%. What is the average daily balance?
+    Correct answer: $516.13
+
+24. [3.7] What is negative amortization?
+    Correct answer: The minimum payment is less than the monthly interest, so unpaid interest is added to the balance and the balance grows.
+
+======================================================================
+Chapter 7 Homework: Measurement and Geometry
+Ch07_Measurement_Geometry_Homework_QTI.zip
+======================================================================
+01. [7.1] Convert 42 inches to feet.
+    Correct answer: 3.5 ft
+
+02. [7.1] Convert 4 L 32 mL to liters.
+    Correct answer: 4.032 L
+
+03. [7.1] Convert 200 m to feet. Use 1 m ≈ 3.28 ft.
+    Correct answer: 656 ft
+
+04. [7.2] Two angles of a triangle measure 38° and 71°. What is the third angle?
+    Correct answer: 71°
+
+05. [7.2] What is the complement of a 38° angle?
+    Correct answer: 52°
+
+06. [7.2] Two lines cross. One angle is 115°. What is the measure of an angle next to it (supplementary to it)?
+    Correct answer: 65°
+
+07. [7.3A] A rectangle is 12 ft by 8 ft. What is its perimeter?
+    Correct answer: 40 ft
+
+08. [7.3A] A square has sides of 60 ft. What is its perimeter?
+    Correct answer: 240 ft
+
+09. [7.3A] A circle has diameter 14 cm. Use π ≈ 3.14. What is its circumference?
+    Correct answer: 43.96 cm
+
+10. [7.3B] A triangle has base 12 cm and height 6 cm. What is its area?
+    Correct answer: 36 cm²
+
+11. [7.3B] A trapezoid has bases 14 ft and 6 ft and height 7 ft. What is its area?
+    Correct answer: 70 ft²
+
+12. [7.3B] A circle has diameter 10 m. Use π ≈ 3.14. What is its area?
+    Correct answer: 78.5 m²
+
+13. [7.4] Triangles ABC and DEF are similar. AB = 6 cm, DE = 15 cm, and CH = 4 cm. What is the matching height FG?
+    Correct answer: 10 cm
+
+14. [7.4] A right triangle has legs 9 and 12. What is the hypotenuse?
+    Correct answer: 15
+
+15. [7.4] What does it mean when two triangles are congruent?
+    Correct answer: They have the same shape and the same size.
+
+16. [7.5A] A cube has side length 1.5 m. What is its volume?
+    Correct answer: 3.375 m³
+
+17. [7.5A] A cone has radius 8 cm and height 12 cm. What is its volume? Round to the nearest hundredth.
+    Correct answer: 804.25 cm³
+
+18. [7.5A] A sphere has radius 3 in. Use the π key. What is its volume, rounded to the nearest hundredth?
+    Correct answer: 113.10 in³
+
+19. [7.5B] A cube has side length 5 ft. What is its surface area?
+    Correct answer: 150 ft²
+
+20. [7.5B] A box is 5 in. by 4 in. by 2 in. What is its surface area?
+    Correct answer: 76 in²
+
+21. [7.5B] A cylinder has radius 2 m and height 9 m. Use the π key. What is its surface area, rounded to the nearest hundredth?
+    Correct answer: 138.23 m²
+
+22. [7.6] In a right triangle, the side opposite angle θ is 5 and the hypotenuse is 13. What is sin θ?
+    Correct answer: 5/13 ≈ 0.38
+
+23. [7.6] In a right triangle, the side opposite angle θ is 6 and the adjacent side is 8. What is tan θ?
+    Correct answer: 0.75
+
+24. [7.6] A tree casts a shadow 50 ft long. The angle of elevation to the top of the tree is 40°. Use tan 40° ≈ 0.8391. How tall is the tree? Round to the nearest tenth.
+    Correct answer: 42.0 ft
+
+======================================================================
+Chapter 9 Homework: Applications of Equations
+Ch09_Applications_of_Equations_Homework_QTI.zip
+======================================================================
+01. [9.1A] Solve 4x + 7 = 31 − 2x.
+    Correct answer: x = 4
+
+02. [9.1A] Solve 3m − 8 = 19.
+    Correct answer: m = 9
+
+03. [9.1A] Solve 4(a − 3) = 20.
+    Correct answer: a = 8
+
+04. [9.1B] H = 2.9L + 78.1 gives height H in cm from humerus length L in cm. A person's height is H = 182.5 cm. What is L?
+    Correct answer: 36 cm
+
+05. [9.1B] Solve y = mx + b for x.
+    Correct answer: x = (y − b) ÷ m
+
+06. [9.1B] Solve A = P + Prt for t.
+    Correct answer: t = (A − P) ÷ (Pr)
+
+07. [9.2A] A worker earns $1,150 for a 40-hour week. What is the hourly rate?
+    Correct answer: $28.75 per hour
+
+08. [9.2A] An 18-oz jar of peanut butter costs $2.69. A 28-oz jar costs $3.99. Which jar is the better buy?
+    Correct answer: The 28-oz jar
+
+09. [9.2A] $1 = 0.7058 British pounds. How many pounds do you get for $5,000?
+    Correct answer: 3,529 pounds
+
+10. [9.2B] Write 16 hours to 144 hours as a fraction in simplest form.
+    Correct answer: 1/9
+
+11. [9.2B] Solve the proportion x/9 = 8/12.
+    Correct answer: x = 6
+
+12. [9.2B] A car travels 240 mi on 8 gal of gas. At this rate, how far can it travel on 12 gal?
+    Correct answer: 360 mi
+
+13. [9.3A] Write 7.5% as a fraction in simplest form.
+    Correct answer: 3/40
+
+14. [9.3A] Write 5/8 as a percent.
+    Correct answer: 62.5%
+
+15. [9.3A] Write 0.059 as a percent.
+    Correct answer: 5.9%
+
+16. [9.3B] A broker earns 3% of a $275,000 sale. What is the commission?
+    Correct answer: $8,250
+
+17. [9.3B] 45 is what percent of 180?
+    Correct answer: 25%
+
+18. [9.3B] The federal debt rose from $7.91 trillion to $13.53 trillion. What is the percent increase, to the nearest tenth of a percent?
+    Correct answer: 71.0%
+
+19. [9.4A] Solve (x − 5)(x + 2) = 0.
+    Correct answer: x = 5 or x = −2
+
+20. [9.4A] Solve x² − 7x + 12 = 0.
+    Correct answer: x = 3 or x = 4
+
+21. [9.4A] Solve x² − 16 = 0.
+    Correct answer: x = 4 or x = −4
+
+22. [9.4B] Write 2x² = 4x − 1 in standard form.
+    Correct answer: 2x² − 4x + 1 = 0
+
+23. [9.4B] Solve x² + 2x − 1 = 0. Give the exact solutions.
+    Correct answer: x = −1 ± √2
+
+24. [9.4B] An arrow has height h = 48t − 16t² feet after t seconds. When is the arrow 32 ft high?
+    Correct answer: At 1 s and 2 s
