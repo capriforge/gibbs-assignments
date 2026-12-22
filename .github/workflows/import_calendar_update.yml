@@ -1,0 +1,23 @@
+name: import-calendar-update
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack
+        run: |
+          curl -L -sS -o /tmp/cal.zip 'https://tmpfiles.org/dl/1797917557.6755a333917488ac/wRABkobNsGRM/spring_2027_pacing_calendar.zip'
+          unzip -t /tmp/cal.zip
+          rm -rf /tmp/cal_extract Spring_2027_Pacing_Calendar
+          mkdir -p /tmp/cal_extract
+          unzip -o /tmp/cal.zip -d /tmp/cal_extract
+          cp -r /tmp/cal_extract/Spring_2027_Pacing_Calendar Spring_2027_Pacing_Calendar
+      - name: Commit calendar update
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add Spring_2027_Pacing_Calendar
+          if git diff --cached --quiet; then echo 'No changes'; else git commit -m 'Update Spring 2027 pacing calendar to 4 whole-chapter quizzes'; git push; fi
