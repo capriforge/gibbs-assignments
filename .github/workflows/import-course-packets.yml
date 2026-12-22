@@ -1,0 +1,42 @@
+name: Import course chapter packets
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-course-packets.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-packets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and unpack packets
+        run: |
+          set -euo pipefail
+          page="$(curl -fsSL 'https://tmpfiles.org/wwAhkm0hj0cC/course_packets_import.zip')"
+          url="$(printf '%s' "$page" | grep -oE 'https://tmpfiles\.org/dl/[^"]+' | head -n 1)"
+          echo "Download URL: $url"
+          curl -fsSL -o /tmp/packets.zip "$url"
+          echo "985acf2b243dbd37aa8b65f44ffa45aa9db806a286f49be515de0828fcf16557  /tmp/packets.zip" | sha256sum -c -
+          unzip -q -o /tmp/packets.zip -d .
+      - name: Commit chapter packets
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Auf/Chapter_Packets Fin/Chapter_Packets
+          git commit -m "Add chapter packets for Auf Ch04-13 and Fin Ch03-11"
+          git push origin HEAD:main
+      - name: Remove this workflow
+        run: |
+          set -euo pipefail
+          git rm .github/workflows/import-course-packets.yml
+          git commit -m "Remove temporary course packet import workflow"
+          git push origin HEAD:main
