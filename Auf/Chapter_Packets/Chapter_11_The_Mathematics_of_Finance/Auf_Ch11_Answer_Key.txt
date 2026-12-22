@@ -1,0 +1,107 @@
+Auf · Chapter 11 — The Mathematics of Finance
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Auf_Ch11_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 11.1 · Simple Interest
+========================================================================
+Bell Work: $32.50
+Group Problem 1: $225; $5,225
+Group Problem 2: 9.6%
+Independent Problem 1: $819.00
+Independent Problem 2: $3,848.77
+Independent Problem 3: 8.5%
+Exit Ticket: 14%
+
+========================================================================
+SECTION 11.2 · Compound Interest
+========================================================================
+Bell Work: $530.45
+Group Problem 1: $13,685.69
+Group Problem 2: $20,189.14
+Independent Problem 1: $6,691.10
+Independent Problem 2: $4,100.81
+Independent Problem 3: $112,249.74
+Exit Ticket: 3.04%
+
+========================================================================
+SECTION 11.3 · Credit Cards and Consumer Loans
+========================================================================
+Bell Work: $16.55
+Group Problem 1: $150.61
+Group Problem 2: 7.3%
+Independent Problem 1: $9.30
+Independent Problem 2: $360.88
+Independent Problem 3: $1,665.50
+Exit Ticket: Government pays interest while in school (subsidized); student owes it (unsubsidized).
+
+========================================================================
+SECTION 11.4 · Stocks, Bonds, and Mutual Funds
+========================================================================
+Bell Work: $168
+Group Problem 1: 2.5%
+Group Problem 2: $1,500
+Independent Problem 1: $1,650
+Independent Problem 2: $144
+Independent Problem 3: 170 shares
+Exit Ticket: Stock = ownership, no promised return; bond = loan with promised interest and repayment.
+
+========================================================================
+SECTION 11.5 · Home Ownership
+========================================================================
+Bell Work: $10,800; $259,200
+Group Problem 1: $86,690
+Group Problem 2: $6,400
+Independent Problem 1: $846.97
+Independent Problem 2: $116,762.02
+Independent Problem 3: $1,285.10
+Exit Ticket: $115,838
+
+========================================================================
+HOMEWORK QUESTION BANK — 15 questions
+File: Auf_Ch11_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [11.1] What is the simple interest on $4,800 invested at 5% annual simple interest for 3 years?
+    Correct answer: $720
+
+02. [11.1] A 45-day loan of $3,500 has an 8% annual rate. Using the ordinary method, what is the interest?
+    Correct answer: $35.00
+
+03. [11.1] The maturity value of a 2-month loan of $3,500 is $3,593. What is the annual simple interest rate?
+    Correct answer: 15.94%
+
+04. [11.2] What is the compound amount of $2,000 at 6% compounded quarterly for 3 years?
+    Correct answer: $2,391.24
+
+05. [11.2] How much should be invested now at 8% compounded quarterly to have $30,000 in 5 years?
+    Correct answer: $20,189.14
+
+06. [11.2] Which investment has the higher annual yield: 5.5% compounded quarterly or 5.25% compounded monthly?
+    Correct answer: 5.5% compounded quarterly
+
+07. [11.3] A card has an average daily balance of $620 and a monthly rate of 1.5%. What is the finance charge?
+    Correct answer: $9.30
+
+08. [11.3] A $675 refrigerator is bought with 20% down. The $540 balance has a 9% simple finance charge over 12 monthly payments. What is the approximate APR?
+    Correct answer: 16.6%
+
+09. [11.3] Which statement about a subsidized Stafford student loan is correct?
+    Correct answer: The government pays the interest while the student is in school.
+
+10. [11.4] A stock pays an annual dividend of $1.48 per share and trades at $42. What is the dividend yield?
+    Correct answer: 3.5%
+
+11. [11.4] A $10,000 bond has a 3% coupon and a 5-year maturity. What total interest does it pay?
+    Correct answer: $1,500
+
+12. [11.4] A mutual fund has $606 million in assets, $2 million in liabilities, and 25 million shares. What is the NAV?
+    Correct answer: $24.16
+
+13. [11.5] A home sells for $270,000 with a 4% down payment. What is the mortgage amount?
+    Correct answer: $259,200
+
+14. [11.5] A $160,000 mortgage is charged 4 points. What is the charge for points?
+    Correct answer: $6,400
+
+15. [11.5] A homeowner has a $1,145.60 monthly mortgage, $1,074 annual property tax, and $600 annual fire insurance. What is the total monthly payment?
+    Correct answer: $1,285.10

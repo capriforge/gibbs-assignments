@@ -1,0 +1,107 @@
+Auf · Chapter 13 — Statistics
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Auf_Ch13_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 13.1 · Measures of Central Tendency
+========================================================================
+Bell Work: 11
+Group Problem 1: 16
+Group Problem 2: 84
+Independent Problem 1: 4
+Independent Problem 2: 7.5
+Independent Problem 3: 85
+Exit Ticket: Mean 6; median 6
+
+========================================================================
+SECTION 13.2 · Measures of Dispersion
+========================================================================
+Bell Work: 15
+Group Problem 1: 9
+Group Problem 2: 15
+Independent Problem 1: 6.67
+Independent Problem 2: 3
+Independent Problem 3: It uses only the greatest and least values.
+Exit Ticket: 2.58
+
+========================================================================
+SECTION 13.3 · Measures of Relative Position
+========================================================================
+Bell Work: −1.5
+Group Problem 1: A: 2; B: 1
+Group Problem 2: 64th percentile
+Independent Problem 1: 1.5
+Independent Problem 2: Q1 = 6; Q3 = 13
+Independent Problem 3: Box 12 to 25; line at 18; whiskers to 5 and 40.
+Exit Ticket: Below the mean by 0.5 SD.
+
+========================================================================
+SECTION 13.4 · Normal Distributions
+========================================================================
+Bell Work: About 95%
+Group Problem 1: z = 1; probability ≈ 0.16
+Group Problem 2: About 488 fish
+Independent Problem 1: 63%
+Independent Problem 2: 1.5
+Independent Problem 3: 0.0668
+Exit Ticket: About 97.5%
+
+========================================================================
+SECTION 13.5 · Linear Regression and Correlation
+========================================================================
+Bell Work: Strong negative linear relationship
+Group Problem 1: 13
+Group Problem 2: Extrapolation
+Independent Problem 1: Weak positive linear relationship
+Independent Problem 2: No; r does not depend on units.
+Independent Problem 3: 25
+Exit Ticket: Extrapolation
+
+========================================================================
+HOMEWORK QUESTION BANK — 15 questions
+File: Auf_Ch13_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [13.1] Find the mean of 6, 11, 4, 9, and 10.
+    Correct answer: 8
+
+02. [13.1] Find the median of 9, 3, 7, 12, 5, and 10.
+    Correct answer: 8
+
+03. [13.1] Which statement about the mode is true?
+    Correct answer: A data set can have no mode or more than one mode.
+
+04. [13.2] Find the range of 22, 15, 31, 18, 27, and 12.
+    Correct answer: 19
+
+05. [13.2] A sample of 5 values has squared deviations that sum to 48. What is the sample variance?
+    Correct answer: 12
+
+06. [13.2] Which formula gives the population standard deviation?
+    Correct answer: √[Σ(x − μ)² ÷ n]
+
+07. [13.3] A data set has mean 50 and standard deviation 5. What is the z-score for x = 62?
+    Correct answer: 2.4
+
+08. [13.3] A student scored higher than 270 of 360 students. What percentile is the score?
+    Correct answer: 75th percentile
+
+09. [13.3] Data: 2, 4, 6, 8, 10, 12. What are Q1 and Q3 using the median procedure?
+    Correct answer: Q1 = 4, Q3 = 10
+
+10. [13.4] In a normal distribution, what percent of the data lie within 1 standard deviation of the mean?
+    Correct answer: About 68%
+
+11. [13.4] Scores are normal with mean 300 and standard deviation 40. What is the z-score for 340?
+    Correct answer: 1
+
+12. [13.4] A grouped frequency distribution has classes 0–5, 5–10, and 10–15. Where does a value of 10 belong?
+    Correct answer: In the 10–15 class
+
+13. [13.5] What does the least-squares regression line minimize?
+    Correct answer: The sum of squared vertical deviations from points to the line.
+
+14. [13.5] A correlation coefficient of r = −0.85 indicates what?
+    Correct answer: A strong negative linear relationship
+
+15. [13.5] A regression line is y = 2.4x + 5. What is the predicted value of y when x = 10?
+    Correct answer: 29

@@ -1,0 +1,87 @@
+Auf · Chapter 5 — The Mathematics of Graphs
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Auf_Ch05_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 5.1 · Graphs and Euler Circuits
+========================================================================
+Bell Work: Yes; all vertices have even degree.
+Group Problem 1: No circuit; yes, an Euler path from the two odd vertices.
+Group Problem 2: Sum of degrees is 14, so the sixth degree is 2.
+Independent Problem 1: No; a vertex with four edges needs at least five vertices.
+Independent Problem 2: Both; all degrees are even, so an Euler circuit exists.
+Independent Problem 3: Both A and D have odd degree.
+Exit Ticket: No; an Euler path allows exactly two odd-degree vertices.
+
+========================================================================
+SECTION 5.2 · Weighted Graphs and Hamiltonian Circuits
+========================================================================
+Bell Work: It visits every vertex exactly once and returns to start.
+Group Problem 1: Yes; n ÷ 2 = 3, and every degree is at least 3.
+Group Problem 2: A–B–C–A; weight 18.
+Independent Problem 1: Yes; every degree is at least 5 ÷ 2 = 2.5.
+Independent Problem 2: A–B–D–C–A; weight 18.
+Independent Problem 3: A cheap early edge can force expensive edges later.
+Exit Ticket: Every vertex has degree at least n ÷ 2.
+
+========================================================================
+SECTION 5.3 · Planarity and Euler's Formula
+========================================================================
+Bell Work: 4 faces
+Group Problem 1: 14 edges
+Group Problem 2: No; the Subgraph Theorem makes it nonplanar.
+Independent Problem 1: 6 faces
+Independent Problem 2: Shrink an edge to merge its endpoints; merge multiple edges into one.
+Independent Problem 3: No; the Nonplanar Graph Theorem says it is nonplanar.
+Exit Ticket: 6 faces
+
+========================================================================
+SECTION 5.4 · Graph Coloring
+========================================================================
+Bell Work: 3; a triangle has an odd 3-vertex circuit.
+Group Problem 1: 3 time slots, one per color.
+Group Problem 2: 2 colors; colors 1, 2, 1, 2 around the cycle.
+Independent Problem 1: 3 colors; the graph is a triangle.
+Independent Problem 2: No; it has an odd circuit.
+Independent Problem 3: Its edges link neighboring countries and can be drawn without crossing.
+Exit Ticket: Every planar graph can be colored with at most four colors.
+
+========================================================================
+HOMEWORK QUESTION BANK — 12 questions
+File: Auf_Ch05_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [5.1] A connected graph has vertex degrees 4, 2, 2, 2, and 2. What does the Eulerian Graph Theorem tell you?
+    Correct answer: It has an Euler circuit because every degree is even.
+
+02. [5.1] A connected graph has exactly two vertices of odd degree. Which statement is true?
+    Correct answer: It has an Euler path starting at one odd vertex and ending at the other.
+
+03. [5.1] Which rule best describes Fleury's algorithm for finding an Euler circuit?
+    Correct answer: Avoid using a bridge unless no other edge is available.
+
+04. [5.2] A connected graph has 6 vertices, no multiple edges, and every vertex has degree 3 or more. What follows from Dirac's theorem?
+    Correct answer: It must have a Hamiltonian circuit.
+
+05. [5.2] A Hamiltonian circuit A–B–C–D–A has edge weights 4, 3, 8, and 6. What is its total weight?
+    Correct answer: 21
+
+06. [5.2] What is the main difference between the greedy algorithm and the edge-picking algorithm?
+    Correct answer: Greedy builds a route from a start vertex; edge-picking selects edges without early circuits or degree three.
+
+07. [5.3] A connected planar graph has 7 vertices and 10 edges. How many faces does it have, including the infinite face?
+    Correct answer: 5
+
+08. [5.3] Which condition proves that a graph is nonplanar?
+    Correct answer: It contains K5 as a subgraph.
+
+09. [5.3] Euler's formula v + f = e + 2 applies to which graphs?
+    Correct answer: Connected planar graphs drawn without edge crossings.
+
+10. [5.4] A map graph is a 6-cycle. What is its chromatic number?
+    Correct answer: 2
+
+11. [5.4] Which graph is guaranteed to be 2-colorable?
+    Correct answer: A graph with no odd-length circuit.
+
+12. [5.4] What does the Four-Color Theorem state?
+    Correct answer: Every planar graph can be colored with at most four colors.

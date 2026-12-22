@@ -1,0 +1,167 @@
+Auf · Chapter 7 — Measurement and Geometry
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Auf_Ch07_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 7.1 · Measurement
+========================================================================
+Bell Work: 1.5 feet
+Group Problem 1: 7,000 pounds
+Group Problem 2: 245 centimeters
+Independent Problem 1: 4.5 cups
+Independent Problem 2: 750 meters
+Independent Problem 3: 4.025 liters
+Exit Ticket: 2.5 grams
+
+========================================================================
+SECTION 7.2 · Basic Concepts of Euclidean Geometry
+========================================================================
+Bell Work: 52°
+Group Problem 1: 65°
+Group Problem 2: 27 m
+Independent Problem 1: 67°
+Independent Problem 2: 58°
+Independent Problem 3: Vertical 115°; adjacent 65°
+Exit Ticket: 69°
+
+========================================================================
+SECTION 7.3 · Perimeter and Area of Plane Figures
+========================================================================
+Bell Work: 100 in.
+Group Problem 1: 70 ft²
+Group Problem 2: 50.27 ft
+Independent Problem 1: 36 cm²
+Independent Problem 2: 240 ft
+Independent Problem 3: 49π in²
+Exit Ticket: Area 36 m²; perimeter 26 m
+
+========================================================================
+SECTION 7.4 · Properties of Triangles
+========================================================================
+Bell Work: 6 cm
+Group Problem 1: 15 cm
+Group Problem 2: 12 m
+Independent Problem 1: x = 12 cm
+Independent Problem 2: 7.14 in.
+Independent Problem 3: SAS
+Exit Ticket: 13
+
+========================================================================
+SECTION 7.5 · Volume and Surface Area
+========================================================================
+Bell Work: 3.375 m³
+Group Problem 1: 75.40 m³
+Group Problem 2: 51.05 m²
+Independent Problem 1: 36π cm³
+Independent Problem 2: 96 in²
+Independent Problem 3: 62 cm²
+Exit Ticket: 20π in³
+
+========================================================================
+SECTION 7.6 · Right Triangle Trigonometry
+========================================================================
+Bell Work: 0.75
+Group Problem 1: 14.3 ft
+Group Problem 2: 36.0°
+Independent Problem 1: 66.5°
+Independent Problem 2: 22.6°
+Independent Problem 3: 18.8 ft
+Exit Ticket: 26.6°
+
+========================================================================
+SECTION 7.7 · Non-Euclidean Geometry
+========================================================================
+Bell Work: 7 blocks
+Group Problem 1: dC = 10; dE ≈ 7.2 blocks
+Group Problem 2: 4.19 m²
+Independent Problem 1: Riemannian (spherical) geometry
+Independent Problem 2: It is less than 180°.
+Independent Problem 3: 11 blocks
+Exit Ticket: 2.09 square units
+
+========================================================================
+SECTION 7.8 · Fractals
+========================================================================
+Bell Work: 1.465
+Group Problem 1: 1.5
+Group Problem 2: 1.262
+Independent Problem 1: 2
+Independent Problem 2: The Koch curve
+Independent Problem 3: 1
+Exit Ticket: 3
+
+========================================================================
+HOMEWORK QUESTION BANK — 24 questions
+File: Auf_Ch07_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [7.1] Convert 42 inches to feet.
+    Correct answer: 3.5 ft
+
+02. [7.1] Convert 4 L 32 mL to liters.
+    Correct answer: 4.032 L
+
+03. [7.1] Convert 200 m to feet. Use 1 m ≈ 3.28 ft.
+    Correct answer: 656 ft
+
+04. [7.2] Find the measure of the complement of a 38° angle.
+    Correct answer: 52°
+
+05. [7.2] Two angles of a triangle measure 43° and 86°. What is the measure of the third angle?
+    Correct answer: 51°
+
+06. [7.2] Two parallel lines are cut by a transversal. One angle measures 58°. What is the measure of its alternate interior angle?
+    Correct answer: 58°
+
+07. [7.3] A trapezoid has bases 14 ft and 6 ft and height 7 ft. What is its area?
+    Correct answer: 70 ft²
+
+08. [7.3] A circle has diameter 10 m. What is its area to the nearest hundredth?
+    Correct answer: 78.54 m²
+
+09. [7.3] A rectangle measures 30 in. by 20 in. What is its perimeter?
+    Correct answer: 100 in.
+
+10. [7.4] A right triangle has one leg 8 in. and hypotenuse 12 in. How long is the other leg, to the nearest hundredth?
+    Correct answer: 8.94 in.
+
+11. [7.4] Two triangles have two sides and the included angle equal in measure. Which congruence test applies?
+    Correct answer: SAS
+
+12. [7.4] In similar triangles, a side of 6 cm corresponds to 9 cm, and a side of 8 cm corresponds to x cm. Find x.
+    Correct answer: 12 cm
+
+13. [7.5] A cone has radius 8 cm and height 12 cm. What is its volume to the nearest hundredth?
+    Correct answer: 804.25 cm³
+
+14. [7.5] A sphere has radius 3 cm. What is its surface area?
+    Correct answer: 36π cm² ≈ 113.10 cm²
+
+15. [7.5] A cube has side length 4 in. What is its surface area?
+    Correct answer: 96 in²
+
+16. [7.6] In a right triangle, the side opposite angle θ is 5 and the hypotenuse is 13. What is sin θ?
+    Correct answer: 5/13
+
+17. [7.6] A flagpole stands 62 ft from a point on the ground. The angle of elevation to its top is 34°. How tall is the flagpole, to the nearest tenth of a foot?
+    Correct answer: 41.8 ft
+
+18. [7.6] Which angle is measured downward from a horizontal line of sight?
+    Correct answer: Angle of depression
+
+19. [7.7] What is the city distance between P(−4, −3) and Q(2, −1)?
+    Correct answer: 8 blocks
+
+20. [7.7] A spherical triangle has three right angles on a sphere of radius 1 ft. What is its area?
+    Correct answer: π/2 ≈ 1.57 ft²
+
+21. [7.7] In which geometry do any two distinct lines intersect, with no parallel lines?
+    Correct answer: Riemannian (spherical) geometry
+
+22. [7.8] What is the similarity dimension of the Koch curve?
+    Correct answer: ln 4 / ln 3 ≈ 1.262
+
+23. [7.8] The Sierpinski gasket has replacement ratio 3 and scaling ratio 2. What is its similarity dimension?
+    Correct answer: ln 3 / ln 2 ≈ 1.585
+
+24. [7.8] Which figure is strictly self-similar?
+    Correct answer: The Koch curve

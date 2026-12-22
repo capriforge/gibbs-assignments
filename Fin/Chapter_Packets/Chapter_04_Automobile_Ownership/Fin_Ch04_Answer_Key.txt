@@ -1,0 +1,187 @@
+Fin · Chapter 4 — Automobile Ownership
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Fin_Ch04_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 4.1 · Automobile Ads
+========================================================================
+Bell Work: $611
+Group Problem 1: $34.00
+Group Problem 2: $55.00
+Independent Problem 1: $703
+Independent Problem 2: f(x) = 36 when x ≤ 4; f(x) = 36 + 4.25(x − 4) when x > 4
+Independent Problem 3: $4.00 per 1,000 impressions
+Exit Ticket: $21,600
+
+========================================================================
+SECTION 4.2 · Automobile Transactions
+========================================================================
+Bell Work: Median = 18; range = 15
+Group Problem 1: Q1 = 6.5, Q3 = 14.5, IQR = 8
+Group Problem 2: L(x) = 16,400 when x ≤ 36,000; L(x) = 16,400 + 0.25(x − 36,000) when x > 36,000
+Independent Problem 1: Lower = −16; upper = 80
+Independent Problem 2: No; the upper boundary is 130
+Independent Problem 3: $17,752
+Exit Ticket: 11.5
+
+========================================================================
+SECTION 4.3 · Automobile Insurance
+========================================================================
+Bell Work: $1,800
+Group Problem 1: $124
+Group Problem 2: $100,000
+Independent Problem 1: $0
+Independent Problem 2: $3,300
+Independent Problem 3: $650
+Exit Ticket: $1,600
+
+========================================================================
+SECTION 4.4 · Probability: The Basis of Insurance
+========================================================================
+Bell Work: 23/43 ≈ 0.535
+Group Problem 1: 12/30 = 0.40
+Group Problem 2: 18/40 = 0.45
+Independent Problem 1: Yes, because 0.4 × 0.3 = 0.12
+Independent Problem 2: No; the probabilities differ, so the events are associated
+Independent Problem 3: 0.3
+Exit Ticket: 0.35
+
+========================================================================
+SECTION 4.5 · Linear Automobile Depreciation
+========================================================================
+Bell Work: $2,000 per year
+Group Problem 1: y = 27,600 − 2,300x
+Group Problem 2: $14,950
+Independent Problem 1: $250 per month
+Independent Problem 2: $20,160
+Independent Problem 3: 8 years
+Exit Ticket: y = 18,000 − 1,500x
+
+========================================================================
+SECTION 4.6 · Historical and Exponential Depreciation
+========================================================================
+Bell Work: y = 20,000(0.90)^x
+Group Problem 1: Common ratio 0.86; rate 14%
+Group Problem 2: About $24,526.37
+Independent Problem 1: About $15,817.96
+Independent Problem 2: 10% per year
+Independent Problem 3: About 2.19 years
+Exit Ticket: $28,350
+
+========================================================================
+SECTION 4.7 · Driving Data
+========================================================================
+Bell Work: 288 miles
+Group Problem 1: 24 hours 9 minutes
+Group Problem 2: $12.50
+Independent Problem 1: 10 gallons
+Independent Problem 2: About $4.04
+Independent Problem 3: About 104.6 km/h
+Exit Ticket: 60 miles per hour
+
+========================================================================
+SECTION 4.8 · Driving Safety Data
+========================================================================
+Bell Work: 222 feet
+Group Problem 1: 96 feet
+Group Problem 2: 273.6 feet
+Independent Problem 1: 150 feet
+Independent Problem 2: 372 feet
+Independent Problem 3: Less; about 148.5 feet
+Exit Ticket: Braking distance depends on speed squared; doubling speed quadruples it.
+
+========================================================================
+SECTION 4.9 · Accident Investigation Data
+========================================================================
+Bell Work: About 49.0 miles per hour
+Group Problem 1: 51 feet
+Group Problem 2: Radius 52 feet; speed about 27.2 miles per hour
+Independent Problem 1: About 31.0 miles per hour
+Independent Problem 2: About 0.59 second
+Independent Problem 3: About 43 feet
+Exit Ticket: It multiplies by √2, about 1.41 times.
+
+========================================================================
+HOMEWORK QUESTION BANK — 27 questions
+File: Fin_Ch04_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [4.1] A used car costs $7,400 and sales tax is 8.5%. How much sales tax is paid?
+    Correct answer: $629.00
+
+02. [4.1] A car ad costs $42 for the first two lines and $6.75 per extra line each week. What does a 6-line ad cost for 3 weeks?
+    Correct answer: $207.00
+
+03. [4.1] An ad costs $32.25 for up to three lines and $6 per extra line. What is the cost of a 5-line ad?
+    Correct answer: $44.25
+
+04. [4.2] What is the interquartile range of 5, 8, 10, 12, 15, 18, 20, 24?
+    Correct answer: 10
+
+05. [4.2] What is Q3 for the data set 2, 4, 5, 7, 8, 9, 11, 15, 20?
+    Correct answer: 13
+
+06. [4.2] A lease has $3,000 down, $325 per month for 36 months, and $750 in fees. What is the base lease cost?
+    Correct answer: $15,450
+
+07. [4.3] An annual premium is $1,560, paid monthly with a $5 surcharge each month. What is the monthly payment?
+    Correct answer: $135
+
+08. [4.3] A driver has 100/300 bodily injury insurance. One injured person is awarded $140,000. How much does the insurance company pay that person?
+    Correct answer: $100,000
+
+09. [4.3] A car with a $250 comprehensive deductible is stolen and valued at $12,000. How much does insurance pay?
+    Correct answer: $11,750
+
+10. [4.4] A pail has 5 red, 4 green, and 3 black marbles. One marble is drawn at random. What is P(green)?
+    Correct answer: 1/3
+
+11. [4.4] Of 200 students surveyed, 80 play a sport. Of those 80, 24 are on a school team. What is P(on a team | plays a sport)?
+    Correct answer: 0.30
+
+12. [4.4] Given P(A) = 0.5, P(B) = 0.4, and P(A and B) = 0.20, are A and B independent?
+    Correct answer: Yes, because 0.5 × 0.4 equals 0.20.
+
+13. [4.5] A $24,000 car fully depreciates in a straight line over 8 years. What is the slope of the depreciation equation?
+    Correct answer: −$3,000 per year
+
+14. [4.5] A car is worth $20,000 after 10 months and $17,750 after 19 months. What is the monthly depreciation?
+    Correct answer: $250
+
+15. [4.5] A $30,000 car depreciates $2,000 per year in a straight line. What is it worth after 7 years?
+    Correct answer: $16,000
+
+16. [4.6] A $35,000 new car is worth $28,350 after 1 year. What is the annual depreciation rate?
+    Correct answer: 19%
+
+17. [4.6] A car depreciates 8% per year and is worth $16,213.41 after 5 years. What was its original price?
+    Correct answer: $24,600
+
+18. [4.6] Which equation models a $15,000 car that loses 12% of its value each year?
+    Correct answer: y = 15,000(0.88)^x
+
+19. [4.7] A car gets 35 miles per gallon and gas costs $3.60 per gallon. What is the fuel cost per 100 miles?
+    Correct answer: About $10.29
+
+20. [4.7] A trip of 1,401 miles is driven at an average speed of 58 miles per hour. How long does the trip take, to the nearest minute?
+    Correct answer: 24 hours 9 minutes
+
+21. [4.7] The odometer goes from 10,500.0 to 10,822.0 miles, and 10 gallons of gas are used. What is the MPG?
+    Correct answer: 32.2
+
+22. [4.8] What is the approximate braking distance of a car traveling 48 miles per hour?
+    Correct answer: 96 feet
+
+23. [4.8] Using y = 3.7s + s²/24, what is the total stopping distance at 50 miles per hour?
+    Correct answer: About 289.2 feet
+
+24. [4.8] Using 3.7s feet, what is the perception-reaction distance at 60 miles per hour?
+    Correct answer: 222 feet
+
+25. [4.9] A car leaves skid marks averaging 75 feet on a road with drag factor 0.8 and 100% braking efficiency. What is the minimum speed?
+    Correct answer: About 42.4 miles per hour
+
+26. [4.9] A yaw mark has a 40-foot chord and a 4-foot middle ordinate. What is the radius of the arc?
+    Correct answer: 52 feet
+
+27. [4.9] Cargo falls from a height of 5.5 feet. Using h = 16t², how long does it take to hit the ground?
+    Correct answer: About 0.59 second

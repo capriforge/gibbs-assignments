@@ -1,0 +1,127 @@
+Auf · Chapter 10 — Applications of Functions
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Auf_Ch10_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 10.1 · Rectangular Coordinates and Functions
+========================================================================
+Bell Work: f(4) = 10
+Group Problem 1: Quadrant II
+Group Problem 2: Yes: 5 = 3(2) − 1
+Independent Problem 1: 150 cm²
+Independent Problem 2: Domain {1, 2, 3}; range {4, 7, 9}
+Independent Problem 3: f(−3) = 10
+Exit Ticket: {2, 3, 5}
+
+========================================================================
+SECTION 10.2 · Properties of Linear Functions
+========================================================================
+Bell Work: m = 3
+Group Problem 1: x-intercept (4, 0); y-intercept (0, −3)
+Group Problem 2: y = −x + 2
+Independent Problem 1: m = −2/3
+Independent Problem 2: x-intercept (−2, 0); y-intercept (0, 8)
+Independent Problem 3: y = (3/2)x − 4
+Exit Ticket: Slope −3; y-intercept (0, 2)
+
+========================================================================
+SECTION 10.3 · Finding Linear Models
+========================================================================
+Bell Work: C(x) = 18x + 60; $1,050
+Group Problem 1: y = −2x − 1
+Group Problem 2: y = −2x + 8
+Independent Problem 1: f(t) = 0.1t + 2
+Independent Problem 2: y = 2x + 5
+Independent Problem 3: y = −2,000x + 240,000
+Exit Ticket: y = 4x − 5
+
+========================================================================
+SECTION 10.4 · Quadratic Functions
+========================================================================
+Bell Work: (3, −4)
+Group Problem 1: (3, 0) and (−2, 0)
+Group Problem 2: Minimum at (−2, −7)
+Independent Problem 1: (2, −5)
+Independent Problem 2: (2, 0), a double root
+Independent Problem 3: Maximum value 7 at x = 3
+Exit Ticket: Maximum at (1, 2)
+
+========================================================================
+SECTION 10.5 · Exponential Functions
+========================================================================
+Bell Work: Decay, because 0 < 0.8 < 1
+Group Problem 1: g(3) = 1/8
+Group Problem 2: $2,315.25
+Independent Problem 1: Growth, because 1.05 > 1
+Independent Problem 2: Decay, because 0 < 0.92 < 1
+Independent Problem 3: About $10,272.20
+Exit Ticket: Decay; y-intercept (0, 1)
+
+========================================================================
+SECTION 10.6 · Logarithmic Functions
+========================================================================
+Bell Work: log_2 32 = 5
+Group Problem 1: 3
+Group Problem 2: x = 64
+Independent Problem 1: −3
+Independent Problem 2: x ≈ 7.389
+Independent Problem 3: pH = 4
+Exit Ticket: x = 1,000
+
+========================================================================
+HOMEWORK QUESTION BANK — 18 questions
+File: Auf_Ch10_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [10.1] Which point lies in Quadrant III?
+    Correct answer: (−4, −2)
+
+02. [10.1] What is the domain of the function {(2, 5), (3, 7), (4, 7)}?
+    Correct answer: {2, 3, 4}
+
+03. [10.1] For f(x) = x² − 3x, what is f(5)?
+    Correct answer: 10
+
+04. [10.2] What is the slope of the line through (2, 1) and (6, 9)?
+    Correct answer: 2
+
+05. [10.2] What is the x-intercept of f(x) = 5x − 20?
+    Correct answer: (4, 0)
+
+06. [10.2] What is the slope of the horizontal line y = −4?
+    Correct answer: 0
+
+07. [10.3] A banquet costs $60 plus $18 per person. What is the cost for 20 people?
+    Correct answer: $420
+
+08. [10.3] Which equation is the line through (1, −3) with slope −2?
+    Correct answer: y = −2x − 1
+
+09. [10.3] A tank starts with 12 gallons and uses 0.05 gallon per mile. How far can it travel before the tank is empty?
+    Correct answer: 240 miles
+
+10. [10.4] What is the vertex of f(x) = x² − 8x + 10?
+    Correct answer: (4, −6)
+
+11. [10.4] What are the x-intercepts of f(x) = x² + 3x − 10?
+    Correct answer: (2, 0) and (−5, 0)
+
+12. [10.4] What is the maximum value of f(x) = −4x² + 8x + 1?
+    Correct answer: 5
+
+13. [10.5] Which function is an exponential decay function?
+    Correct answer: y = 100(0.95)^x
+
+14. [10.5] What is the value of $1,000 invested at 4% compounded quarterly for 1 year?
+    Correct answer: $1,040.60
+
+15. [10.5] What is the y-intercept of f(x) = 7^x?
+    Correct answer: (0, 1)
+
+16. [10.6] What is log_3 81?
+    Correct answer: 4
+
+17. [10.6] Which equation is the logarithmic form of 5^3 = 125?
+    Correct answer: log_5 125 = 3
+
+18. [10.6] What is the pH of a solution with [H+] = 1 × 10^−5 moles per liter?
+    Correct answer: 5

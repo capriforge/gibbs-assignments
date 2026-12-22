@@ -1,0 +1,67 @@
+Auf · Chapter 8 — Mathematical Systems
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Auf_Ch08_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 8.1 · Modular Arithmetic
+========================================================================
+Bell Work: 1
+Group Problem 1: Thursday
+Group Problem 2: x = 3 and x = 8
+Independent Problem 1: 5
+Independent Problem 2: 4
+Independent Problem 3: x = 4 and x = 9
+Exit Ticket: 8 o'clock
+
+========================================================================
+SECTION 8.2 · Applications of Modular Arithmetic
+========================================================================
+Bell Work: 5
+Group Problem 1: 9
+Group Problem 2: Valid; the digit sum is 60
+Independent Problem 1: 4
+Independent Problem 2: IVAN
+Independent Problem 3: SXYD
+Exit Ticket: 2
+
+========================================================================
+SECTION 8.3 · Introduction to Group Theory
+========================================================================
+Bell Work: Inverses; for example, −3 is not a whole number
+Group Problem 1: Yes; identity 0; inverse of 3 is 2
+Group Problem 2: Odd + odd is even, so the sum is not in the set
+Independent Problem 1: Yes; identity 1; inverse of 2 is 3
+Independent Problem 2: The two rotations make a full 360° turn, returning every vertex to its start
+Independent Problem 3: 6; the identity leaves 1, 2, 3 in place
+Exit Ticket: Inverse 3; identity 0
+
+========================================================================
+HOMEWORK QUESTION BANK — 9 questions
+File: Auf_Ch08_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [8.1] Evaluate (23 + 38) mod 12.
+    Correct answer: 1
+
+02. [8.1] If today is Friday, what day of the week will it be 30 days from today?
+    Correct answer: Sunday
+
+03. [8.1] In mod 9 arithmetic, what is the multiplicative inverse of 2?
+    Correct answer: 5
+
+04. [8.2] What is the ISBN-13 check digit for the first 12 digits 978-0-521-46915-?
+    Correct answer: 9
+
+05. [8.2] In the Luhn test, which digit is doubled first?
+    Correct answer: The next-to-last digit, moving right to left
+
+06. [8.2] Using a cyclical code that shifts each letter 5 positions forward, what is the code for CAT?
+    Correct answer: HFY
+
+07. [8.3] Which property is NOT required for a set and operation to form a group?
+    Correct answer: Commutativity
+
+08. [8.3] Which set with the stated operation forms a group?
+    Correct answer: The integers with addition
+
+09. [8.3] In mod 8 arithmetic, what is the additive inverse of 5?
+    Correct answer: 3

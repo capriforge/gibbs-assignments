@@ -1,0 +1,67 @@
+Auf · Chapter 4 — Apportionment and Voting
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Auf_Ch04_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 4.1 · Introduction to Apportionment
+========================================================================
+Bell Work: 120 members per officer.
+Group Problem 1: Divisor 1,000; seats 6, 3, 1.
+Group Problem 2: 2, 1, 0 seats.
+Independent Problem 1: Divisor 5,000; quota 1.46.
+Independent Problem 2: 4,500 people per representative.
+Independent Problem 3: 400.
+Exit Ticket: 3 or 4 seats.
+
+========================================================================
+SECTION 4.2 · Introduction to Voting
+========================================================================
+Bell Work: Plurality yes; majority no.
+Group Problem 1: X, with 20 first-place votes.
+Group Problem 2: X, with 96 points.
+Independent Problem 1: 5 points.
+Independent Problem 2: Yes; 13 > 12.5.
+Independent Problem 3: 2 points.
+Exit Ticket: They have the most votes, but not more than half.
+
+========================================================================
+SECTION 4.3 · Weighted Voting Systems
+========================================================================
+Bell Work: [12: 8, 5, 3].
+Group Problem 1: No; 4 + 3 = 7 < 10.
+Group Problem 2: A and B are both critical.
+Independent Problem 1: 2³ = 8 coalitions.
+Independent Problem 2: {A, B} and {A, B, C}.
+Independent Problem 3: Yes; A has veto power because B + C = 9 < 12.
+Exit Ticket: Yes; A has veto power because B + C = 11 < 15.
+
+========================================================================
+HOMEWORK QUESTION BANK — 9 questions
+File: Auf_Ch04_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [4.1] A country has population 48,000 and 16 seats. What is the standard divisor?
+    Correct answer: 3,000
+
+02. [4.1] A country has 7 seats. Three states have standard quotas 3.21, 2.61, and 1.18. Under Hamilton, which state receives the one surplus seat?
+    Correct answer: The state with quota 2.61
+
+03. [4.1] Which expression is the Huntington-Hill number for a state with population P and a current representatives?
+    Correct answer: P² ÷ [a(a + 1)]
+
+04. [4.2] A candidate receives 41% of first-place votes in a five-candidate election. What is the best description of this result?
+    Correct answer: Plurality possible; majority not reached
+
+05. [4.2] With 3 candidates, 10 voters rank A>B>C and 6 rank B>C>A. Using 3, 2, 1 points, what is A's Borda score?
+    Correct answer: 36
+
+06. [4.2] A candidate wins every head-to-head matchup but loses under plurality. Which fairness criterion is violated?
+    Correct answer: Condorcet criterion
+
+07. [4.3] In the weighted voting system [15: 9, 6, 4], which coalitions are winning?
+    Correct answer: {A, B} and {A, B, C}
+
+08. [4.3] In a weighted voting system, voter A is critical in 6 coalitions and all voters are critical 24 times in total. What is the Banzhaf index of A?
+    Correct answer: 1/4
+
+09. [4.3] How many possible coalitions exist for a weighted voting system with 4 voters?
+    Correct answer: 16

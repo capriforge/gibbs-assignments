@@ -1,0 +1,187 @@
+Fin · Chapter 8 — The Stock Market
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Fin_Ch08_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 8.1 · Business Organization
+========================================================================
+Bell Work: 720 shares
+Group Problem 1: $20,000 and $25,000
+Group Problem 2: 17% each
+Independent Problem 1: 12.5%
+Independent Problem 2: 180,000 shares
+Independent Problem 3: 28%
+Exit Ticket: 78,000 shares
+
+========================================================================
+SECTION 8.2 · Stock Market Data
+========================================================================
+Bell Work: $5.73
+Group Problem 1: 236,000 shares
+Group Problem 2: $36.94
+Independent Problem 1: 1,970 thousand shares
+Independent Problem 2: 1.19%
+Independent Problem 3: −16.9%
+Exit Ticket: $0.32
+
+========================================================================
+SECTION 8.3 · Stock Market Data Charts
+========================================================================
+Bell Work: The close is higher than the open.
+Group Problem 1: $0.59
+Group Problem 2: $2.25
+Independent Problem 1: The closing price
+Independent Problem 2: Body $0.50; range $1.60
+Independent Problem 3: 50 million shares
+Exit Ticket: Green day, because close > open.
+
+========================================================================
+SECTION 8.4 · Trends in Stock Closing Prices
+========================================================================
+Bell Work: $13.00
+Group Problem 1: $23.33; $26.67; $28.00
+Group Problem 2: $42.00
+Independent Problem 1: $32.00; $35.33; $36.67
+Independent Problem 2: A buy signal; an upward trend
+Independent Problem 3: It predicts beyond the observed data.
+Exit Ticket: $26.68
+
+========================================================================
+SECTION 8.5 · Stock Market Ticker
+========================================================================
+Bell Work: 22,000 shares
+Group Problem 1: 22,000 shares; $108.65
+Group Problem 2: $8,716.50
+Independent Problem 1: 150K
+Independent Problem 2: $58.79
+Independent Problem 3: $3,100,000
+Exit Ticket: $127.79
+
+========================================================================
+SECTION 8.6 · Stock Transactions
+========================================================================
+Bell Work: $1,567 loss
+Group Problem 1: $1,978
+Group Problem 2: $2,206.25
+Independent Problem 1: 76.8%
+Independent Problem 2: 93%
+Independent Problem 3: $489.00
+Exit Ticket: $300; 25%
+
+========================================================================
+SECTION 8.7 · Stock Transaction Fees
+========================================================================
+Bell Work: $14
+Group Problem 1: $7,105
+Group Problem 2: $11,032
+Independent Problem 1: $5,480
+Independent Problem 2: $5,001
+Independent Problem 3: $2,600
+Exit Ticket: $8,606.25
+
+========================================================================
+SECTION 8.8 · Stock Splits
+========================================================================
+Bell Work: 12,800 shares
+Group Problem 1: $117.72
+Group Problem 2: $31.72; 4.6 billion shares
+Independent Problem 1: 691.25 shares; 0.25 fractional share
+Independent Problem 2: $80.88; 1.1 billion shares
+Independent Problem 3: $634 million
+Exit Ticket: Price halves; shares double.
+
+========================================================================
+SECTION 8.9 · Stock Dividends and Bond Interest
+========================================================================
+Bell Work: $57.00
+Group Problem 1: $883.75
+Group Problem 2: $627.00
+Independent Problem 1: $1.07
+Independent Problem 2: 5%
+Independent Problem 3: $675.25
+Exit Ticket: 5%
+
+========================================================================
+HOMEWORK QUESTION BANK — 27 questions
+File: Fin_Ch08_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [8.1] A partner invests $18,000 in a firm with total investment $150,000. What percent does the partner own?
+    Correct answer: 12%
+
+02. [8.1] A corporation has 800,000 shares outstanding. A shareholder owns 9% of them. How many shares does she own?
+    Correct answer: 72,000
+
+03. [8.1] Which business owner has limited liability for company debts?
+    Correct answer: A shareholder of a corporation
+
+04. [8.2] A stock quote lists 'sales in 100s' as 28,000. What was the actual number of shares traded?
+    Correct answer: 2,800,000 shares
+
+05. [8.2] A stock closed at $51.53 today after closing at $50.00 yesterday. What is the percent net change?
+    Correct answer: 3.06%
+
+06. [8.2] What does a net change of −$1.28 for a stock mean?
+    Correct answer: The price is $1.28 below the previous close.
+
+07. [8.3] A green candlestick closes at $48.20 and opens at $47.10. What is the body length?
+    Correct answer: $1.10
+
+08. [8.3] On a stock bar chart, what does the tick on the right side of each bar represent?
+    Correct answer: The closing price
+
+09. [8.3] A stock's high is $40.65 and its low is $39.39. What is its price range for the day?
+    Correct answer: $1.26
+
+10. [8.4] What is the 3-day SMA for closing prices $12, $15, and $18?
+    Correct answer: $15
+
+11. [8.4] A 4-day SMA is $50.00. The oldest price dropped is $46.00 and the new price is $54.00. What is the new 4-day SMA?
+    Correct answer: $52.00
+
+12. [8.4] A 7-day SMA crosses above a 21-day SMA. What is the usual interpretation?
+    Correct answer: A buy signal and upward trend
+
+13. [8.5] A ticker shows GE 22K@107.37 ▼ 1.28. What does 22K mean?
+    Correct answer: 22,000 shares were traded
+
+14. [8.5] A ticker shows KO 3K@59.31 ▲ 0.52. What was the previous closing price?
+    Correct answer: $58.79
+
+15. [8.5] What is the total value of a trade of 15,000 shares at $124.94 per share?
+    Correct answer: $1,874,100
+
+16. [8.6] Julianne bought stock for $9,433 and sold it for $10,219. What was her capital gain?
+    Correct answer: $786
+
+17. [8.6] Mike bought stock for $4,100 and sold it for $7,100. What is his percent capital gain?
+    Correct answer: 73.2%
+
+18. [8.6] What is an odd lot?
+    Correct answer: Fewer than 100 shares
+
+19. [8.7] Garret makes two trades with a $7 per-trade fee. His purchases are $1,790 and $8,456. What is his cost basis?
+    Correct answer: $10,260
+
+20. [8.7] Yolanda buys $7,000 of stock and pays a 1.5% broker fee. What is her cost basis?
+    Correct answer: $7,105
+
+21. [8.7] What is the amount realized when stock is sold for $11,200 with a 1.5% fee?
+    Correct answer: $11,032
+
+22. [8.8] A corporation does a 4-for-1 split. Before the split, a share costs $120. What is the post-split price?
+    Correct answer: $30
+
+23. [8.8] A company has 2.3 billion shares before a 2-for-1 split. How many shares are outstanding after the split?
+    Correct answer: 4.6 billion
+
+24. [8.8] A 2-for-5 reverse split results in how many shares for an investor who owned 1,000 shares?
+    Correct answer: 400
+
+25. [8.9] Jared buys 400 shares paying an annual dividend of $3.42 per share. What is his annual dividend income?
+    Correct answer: $1,368
+
+26. [8.9] A stock pays an annual dividend of $3.42 and sells for $53.18. What is the yield, to the nearest tenth of a percent?
+    Correct answer: 6.4%
+
+27. [8.9] A $1,000 corporate bond pays 6.2% annual interest for 13 years. How much total interest is paid?
+    Correct answer: $806

@@ -1,0 +1,107 @@
+Fin · Chapter 6 — Income Taxes
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Fin_Ch06_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 6.1 · Tax Tables, Worksheets, and Schedules
+========================================================================
+Bell Work: $51,450 < income ≤ $51,500; tax $6,557
+Group Problem 1: $11,796.22
+Group Problem 2: $36,000
+Independent Problem 1: $19,440
+Independent Problem 2: $17,015
+Independent Problem 3: $81,450 ≤ income < $81,500
+Exit Ticket: The income is $100,000 or more, so the worksheet is required.
+
+========================================================================
+SECTION 6.2 · Modeling Tax Schedules
+========================================================================
+Bell Work: $89,450 < x ≤ $190,750
+Group Problem 1: y = 0.24x − $13,200
+Group Problem 2: $5,080
+Independent Problem 1: y = 0.24x − $8,206
+Independent Problem 2: $33,600
+Independent Problem 3: 12.8%
+Exit Ticket: Marginal is the rate on the next dollar; effective is total tax divided by total income.
+
+========================================================================
+SECTION 6.3 · Income Statements
+========================================================================
+Bell Work: $1,495
+Group Problem 1: $754.60
+Group Problem 2: Social Security $46.79; Medicare $10.94
+Independent Problem 1: $212.61
+Independent Problem 2: Social Security $4,499.96; Medicare $1,052.41
+Independent Problem 3: $1,105.98
+Exit Ticket: Taxes and other deductions are subtracted from gross pay.
+
+========================================================================
+SECTION 6.4 · Form 1040 – Reporting Taxable Income
+========================================================================
+Bell Work: $47,150
+Group Problem 1: $88,689
+Group Problem 2: $90,700
+Independent Problem 1: $691 refund
+Independent Problem 2: $3,766
+Independent Problem 3: $64,000
+Exit Ticket: Employers withheld more federal tax than the taxpayer's tax liability.
+
+========================================================================
+SECTION 6.5 · Reducing Your Form 1040 Tax Liability
+========================================================================
+Bell Work: $250
+Group Problem 1: $69,972
+Group Problem 2: $3,000
+Independent Problem 1: Itemized deductions; taxable income $46,500
+Independent Problem 2: $7,000
+Independent Problem 3: $8,594.50
+Exit Ticket: A deduction lowers taxable income; a credit lowers tax owed dollar for dollar.
+
+========================================================================
+HOMEWORK QUESTION BANK — 15 questions
+File: Fin_Ch06_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [6.1] A single taxpayer has taxable income of $81,492. The tax table row for $81,450 to $81,500 lists $13,232. Which interval matches the row?
+    Correct answer: $81,450 < income ≤ $81,500
+
+02. [6.1] A married couple filing jointly has taxable income of $153,900. The schedule gives $10,294 plus 22% of the amount over $89,450. What is their tax?
+    Correct answer: $24,473
+
+03. [6.1] A single taxpayer has taxable income of $108,500. The worksheet row says multiply by 0.24 and subtract $6,600. What is the tax?
+    Correct answer: $19,440
+
+04. [6.2] A bracket covers income over $190,750 but not over $364,200. Its tax is $32,580 plus 24% of the excess over $190,750. Which equation matches the bracket?
+    Correct answer: y = 0.24x − $13,200
+
+05. [6.2] A taxpayer owes $6,500 in federal tax on taxable income of $50,870. What is the effective tax rate to the nearest tenth of a percent?
+    Correct answer: 12.8%
+
+06. [6.2] Which statement describes a progressive tax system?
+    Correct answer: Higher portions of income are taxed at higher marginal rates.
+
+07. [6.3] A worker's gross pay is $754.60. What is the Social Security deduction at 6.2%?
+    Correct answer: $46.79
+
+08. [6.3] A worker contributes $4,000 to a 401(k) that is not taxed now. Rates are 22% federal and 6% state. How much current tax is saved?
+    Correct answer: $1,120
+
+09. [6.3] Which form reports annual wages and the amount of federal tax withheld?
+    Correct answer: Form W-2
+
+10. [6.4] A single taxpayer has wages of $58,400, interest of $420, dividends of $250, and additional income of $1,930. What is total income?
+    Correct answer: $61,000
+
+11. [6.4] A married couple filing jointly has total income of $118,400 and takes the $27,700 standard deduction. What is their taxable income?
+    Correct answer: $90,700
+
+12. [6.4] A taxpayer's tax liability is $8,809, and employers withheld $9,500. What is the result after filing?
+    Correct answer: A $691 refund
+
+13. [6.5] A taxpayer has AGI of $50,000 and $4,000 of medical expenses. Medical expenses count only above 7.5% of AGI. What medical deduction can be claimed?
+    Correct answer: $250
+
+14. [6.5] A taxpayer has total income of $78,111, student loan interest of $2,139, and paid alimony of $6,000. What is adjusted gross income?
+    Correct answer: $69,972
+
+15. [6.5] Which statement is correct about a tax credit?
+    Correct answer: It reduces tax owed dollar for dollar.

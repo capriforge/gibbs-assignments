@@ -1,0 +1,147 @@
+Fin · Chapter 3 — Consumer Credit
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Fin_Ch03_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 3.1 · Introduction to Consumer Credit
+========================================================================
+Bell Work: $360
+Group Problem 1: $50
+Group Problem 2: $60
+Independent Problem 1: $96
+Independent Problem 2: $2,034
+Independent Problem 3: 9.2%
+Exit Ticket: Pay the full price by the deadline.
+
+========================================================================
+SECTION 3.2 · Loans
+========================================================================
+Bell Work: $179.08
+Group Problem 1: $124.50
+Group Problem 2: About 137%
+Independent Problem 1: $297.92
+Independent Problem 2: $450
+Independent Problem 3: $580
+Exit Ticket: $600
+
+========================================================================
+SECTION 3.3 · Student Loans
+========================================================================
+Bell Work: $1,017.50
+Group Problem 1: $1,980
+Group Problem 2: $18,800
+Independent Problem 1: $0
+Independent Problem 2: $33.90
+Independent Problem 3: $7,049
+Exit Ticket: Interest accrues and is added to the principal on unsubsidized loans.
+
+========================================================================
+SECTION 3.4 · Loan Calculations and Regression
+========================================================================
+Bell Work: $1,320
+Group Problem 1: $1,599.80
+Group Problem 2: About 7.35 years
+Independent Problem 1: $1,920
+Independent Problem 2: $74,591
+Independent Problem 3: Otherwise the payment does not cover monthly interest.
+Exit Ticket: $1,800
+
+========================================================================
+SECTION 3.5 · Credit Cards
+========================================================================
+Bell Work: 1.8%
+Group Problem 1: $0
+Group Problem 2: $806.67
+Independent Problem 1: $50
+Independent Problem 2: $14.00
+Independent Problem 3: $1,140
+Exit Ticket: $0
+
+========================================================================
+SECTION 3.6 · Credit Card Statement
+========================================================================
+Bell Work: $481
+Group Problem 1: $717.05
+Group Problem 2: $3,282.95
+Independent Problem 1: $772
+Independent Problem 2: =A2−B2+C2+D2+E2
+Independent Problem 3: New purchases were added twice.
+Exit Ticket: $2,070
+
+========================================================================
+SECTION 3.7 · Average Daily Balance
+========================================================================
+Bell Work: $510
+Group Problem 1: ADB $750; finance charge $9.00
+Group Problem 2: $20,539.70
+Independent Problem 1: $600
+Independent Problem 2: 54.4%
+Independent Problem 3: It grows by $15; this is negative amortization.
+Exit Ticket: It lowers the balance for more days, so the ADB is lower.
+
+========================================================================
+HOMEWORK QUESTION BANK — 21 questions
+File: Fin_Ch03_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [3.1] A $2,000 computer is bought with 10% down and 24 monthly payments of $85. What is the finance charge?
+    Correct answer: $240
+
+02. [3.1] Anita buys a $2,045.15 TV on a 6-month layaway plan and pays $361 per month. What is the layaway fee?
+    Correct answer: $120.85
+
+03. [3.1] Which statement about a deferred payment plan is correct?
+    Correct answer: Interest is $0 if the full balance is paid by the deadline.
+
+04. [3.2] A $4,000 loan for 2 years at 7% has a table factor of $44.77 per $1,000. What is the monthly payment?
+    Correct answer: $179.08
+
+05. [3.2] Kareem borrows $28,716 for 4 years at 8.12%. A table gives $24.50 per $1,000. What is the monthly payment?
+    Correct answer: $703.54
+
+06. [3.2] A payday loan charges $60 to borrow $500 for 15 days. What is the APR to the nearest percent?
+    Correct answer: About 292%
+
+07. [3.3] A $5,500 unsubsidized loan at 5.5% accrues simple interest for 4.5 years. How much interest accrues?
+    Correct answer: $1,361.25
+
+08. [3.3] A student has loans of $10,700 at 5% and $8,000 at 3.8%. What is the weighted average rate rounded up to the next 1/8%?
+    Correct answer: 4.5%
+
+09. [3.3] Which statement about a Federal Direct Subsidized Loan is true?
+    Correct answer: The government pays the interest while the student is in school.
+
+10. [3.4] A 5-year $10,000 loan at 6% APR has a monthly payment of $193.33. What is the total interest paid?
+    Correct answer: $1,599.80
+
+11. [3.4] Claude pays $350 per month. Given P × r = $122.92 and 12 ln(1 + r) = 0.05886, use t = [ln M − ln(M − P r)] ÷ [12 ln(1 + r)]. About how many years is the loan?
+    Correct answer: About 7.35 years
+
+12. [3.4] A cubic regression equation is y = −0.00913x³ − 0.12496x² − 2.31053x + 100.019, where y is in thousands. What is the predicted balance at x = 7?
+    Correct answer: About $74,591
+
+13. [3.5] A 30-day cycle has a $400 balance for 12 days and a $700 balance for 18 days. The APR is 18%. What is the finance charge?
+    Correct answer: $8.70
+
+14. [3.5] A credit card has a 24% APR and an average daily balance of $800. What is the monthly finance charge?
+    Correct answer: $16.00
+
+15. [3.5] A cardholder reports a lost card after $1,500 of unauthorized charges. How much is the cardholder liable to pay under the Truth-in-Lending Act?
+    Correct answer: Up to $50
+
+16. [3.6] A statement shows previous balance $620.00, payments $150.00, purchases $240.00, late fees $0, and finance charge $7.05. What is the new balance?
+    Correct answer: $717.05
+
+17. [3.6] A credit card has a $4,000 credit limit and a new balance of $717.05. What is the available credit?
+    Correct answer: $3,282.95
+
+18. [3.6] On a spreadsheet, A2 is previous balance, B2 is payments, C2 is purchases, D2 is late fees, and E2 is finance charge. Which formula gives the new balance?
+    Correct answer: =A2−B2+C2+D2+E2
+
+19. [3.7] A 30-day cycle has balances of $400 for 19 days and $700 for 11 days. The monthly rate is 1.2%. What is the finance charge?
+    Correct answer: $6.12
+
+20. [3.7] A credit calendar for 1–30 June shows $600 for days 1–9, $800 for days 10–19, and $500 for days 20–30. What is the average daily balance?
+    Correct answer: $630
+
+21. [3.7] Which statement describes negative amortization?
+    Correct answer: The minimum payment is less than the finance charge, so the balance grows.

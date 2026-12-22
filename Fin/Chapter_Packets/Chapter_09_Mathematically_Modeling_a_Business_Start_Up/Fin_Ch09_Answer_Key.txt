@@ -1,0 +1,187 @@
+Fin · Chapter 9 — Mathematically Modeling a Business Start-Up
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Fin_Ch09_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 9.1 · Inventions
+========================================================================
+Bell Work: 3 digits; skip 501–999, 000, and repeats.
+Group Problem 1: It under-represents candy buyers and is not representative.
+Group Problem 2: Each person tests both laces, so personal differences are controlled.
+Independent Problem 1: (a) experiment; (b) observational study.
+Independent Problem 2: Question-wording bias.
+Independent Problem 3: Random chance can still produce unbalanced groups.
+Exit Ticket: Yes; 52 is far above the old mean.
+
+========================================================================
+SECTION 9.2 · Market Research
+========================================================================
+Bell Work: 54,870,480 groups.
+Group Problem 1: 200 combination locks.
+Group Problem 2: MUWH, MUWF, MUHF, MWHF, UWHF.
+Independent Problem 1: Undercoverage; non-voters cannot be chosen.
+Independent Problem 2: No; sample ranges average below the population range.
+Independent Problem 3: Yes, it is unbiased.
+Exit Ticket: 56 ways (8C3 = 56).
+
+========================================================================
+SECTION 9.3 · Supply and Demand
+========================================================================
+Bell Work: $17.99
+Group Problem 1: $61; about 61%.
+Group Problem 2: Demand exceeds supply; a shortage pushes the price up.
+Independent Problem 1: 1.8w dollars.
+Independent Problem 2: It falls by 40 units.
+Independent Problem 3: Surplus; supply exceeds demand.
+Exit Ticket: $50
+
+========================================================================
+SECTION 9.4 · Fixed and Variable Expenses
+========================================================================
+Bell Work: E = 16.44q + 947,900.
+Group Problem 1: $12.38 per litter box.
+Group Problem 2: q = 45,100; R = $541,200.
+Independent Problem 1: E = −41.25p + 79,000.
+Independent Problem 2: $20.07 per lens.
+Independent Problem 3: Fixed costs remain at zero output; no sales means no revenue.
+Exit Ticket: $14 per widget.
+
+========================================================================
+SECTION 9.5 · Graphs of Expense and Revenue Functions
+========================================================================
+Bell Work: p = $11; maximum revenue $242,000.
+Group Problem 1: p = $0 and $6.50; revenue is $0 at both prices.
+Group Problem 2: $48,000
+Independent Problem 1: (12.8, 20,480).
+Independent Problem 2: Price × linear demand gives a negative p² coefficient.
+Independent Problem 3: Expenses exceed revenue, so the product loses money.
+Exit Ticket: p = $20
+
+========================================================================
+SECTION 9.6 · Breakeven Analysis
+========================================================================
+Bell Work: $30 per item.
+Group Problem 1: $2.70 and $10.30.
+Group Problem 2: 2,480 players.
+Independent Problem 1: Both are about $4.97 million.
+Independent Problem 2: Low price sells more; high price earns more per item.
+Independent Problem 3: The product never breaks even at any real price.
+Exit Ticket: Between $12 and $48.
+
+========================================================================
+SECTION 9.7 · The Profit Equation
+========================================================================
+Bell Work: P = −900p² + 22,100p − 100,000.
+Group Problem 1: $48.83; $565,408.33.
+Group Problem 2: The business never earns a profit.
+Independent Problem 1: E = −599p + 299,000.
+Independent Problem 2: Complex: p = 100 ± 75i.
+Independent Problem 3: Higher prices reduce demand; costs also affect the best profit price.
+Exit Ticket: p = $67.60
+
+========================================================================
+SECTION 9.8 · Mathematically Modeling a Business
+========================================================================
+Bell Work: E = −300p + 58,000.
+Group Problem 1: P = −39p² + 15,414p − 1,464,600; $159 and $236.
+Group Problem 2: R = $364,716; E = $306,300; P = $58,416.
+Independent Problem 1: Transitive property of dependence.
+Independent Problem 2: Between $15 and $55.
+Independent Problem 3: The model uses data and assumptions that may not hold in reality.
+Exit Ticket: 200 units.
+
+========================================================================
+SECTION 9.9 · Optimal Outcomes
+========================================================================
+Bell Work: Yes, yes, no.
+Group Problem 1: P = $144,000 at (1200, 0).
+Group Problem 2: $22,000 at (40, 20).
+Independent Problem 1: $632 at (8, 2).
+Independent Problem 2: x + y ≤ 500.
+Independent Problem 3: The best value on a polygon occurs at a corner.
+Exit Ticket: $800 at (0, 40).
+
+========================================================================
+HOMEWORK QUESTION BANK — 27 questions
+File: Fin_Ch09_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [9.1] A company wants a random sample of 400 students from 5,000. Which method best reduces bias?
+    Correct answer: Assign each student a 4-digit ID and select IDs from a random number table.
+
+02. [9.1] A survey asks, 'Do you support the smart new policy that helps everyone?' What problem is most likely?
+    Correct answer: Question-wording bias.
+
+03. [9.1] A researcher gives one group a new fertilizer and the other group no fertilizer, with trees assigned at random. What is this?
+    Correct answer: A completely randomized experiment.
+
+04. [9.2] How many ways can 4 of 10 golf club brands be chosen without replacement?
+    Correct answer: 210
+
+05. [9.2] Which sampling method gives every group of 4 students from 200 the same chance of selection?
+    Correct answer: Simple random sample.
+
+06. [9.2] The mean of all possible sample means equals the population mean. This shows the estimator is:
+    Correct answer: unbiased.
+
+07. [9.3] A store buys a jacket for $40 wholesale and sells it for $64. What is the percent markup?
+    Correct answer: 60%
+
+08. [9.3] If price is set below equilibrium, what happens?
+    Correct answer: Quantity demanded exceeds supply, causing a shortage and rising prices.
+
+09. [9.3] A demand function q = −25p + 700 has what slope, and what does it mean?
+    Correct answer: −25; each $1 price increase lowers demand by 25 units.
+
+10. [9.4] A company has fixed costs $30,000 and variable cost $12 per item. Write the expense function for q items.
+    Correct answer: E = 12q + 30,000
+
+11. [9.4] Average cost is E = 2.95q + 712,000. What is the average cost when q = 10,000?
+    Correct answer: $74.15
+
+12. [9.4] At the breakeven point, which statement is true?
+    Correct answer: Revenue equals expenses, so profit is $0.
+
+13. [9.5] What is the axis of symmetry of R = −300p² + 9,000p?
+    Correct answer: p = 15
+
+14. [9.5] What does the discriminant b² − 4ac tell you?
+    Correct answer: Whether the quadratic has two, one, or no real roots.
+
+15. [9.5] A revenue quadratic has roots p = 0 and p = 40. At what price is revenue maximized?
+    Correct answer: $20
+
+16. [9.6] What equation must be solved to find breakeven prices?
+    Correct answer: R(p) = E(p)
+
+17. [9.6] A product has R = −2,000p² + 200,000p and E = −40,000p + 1,000,000. Which equation gives breakeven?
+    Correct answer: −2,000p² + 240,000p − 1,000,000 = 0
+
+18. [9.6] A breakeven quadratic has a negative discriminant. What does this mean?
+    Correct answer: There is no real breakeven price.
+
+19. [9.7] If R = −50p² + 6,000p and E = −200p + 100,000, what is P?
+    Correct answer: −50p² + 6,200p − 100,000
+
+20. [9.7] For P = −200p² + 12,000p − 100,000, what price maximizes profit?
+    Correct answer: $30
+
+21. [9.7] What are the roots of p² − 6p + 13 = 0?
+    Correct answer: 3 ± 2i
+
+22. [9.8] Demand q = −40p + 8,000 and E = 25q + 50,000. Which is E in terms of p?
+    Correct answer: E = −1,000p + 250,000
+
+23. [9.8] R = p q and q depends on p. This shows revenue depends on price through demand. Which property is this?
+    Correct answer: The transitive property of dependence
+
+24. [9.8] A profit model has P = −50p² + 7,500p − 200,000. What price maximizes profit?
+    Correct answer: $75
+
+25. [9.9] Which point satisfies x ≥ 0, y ≥ 0, 7x + 3y ≤ 45?
+    Correct answer: (4, 3)
+
+26. [9.9] For vertices (0,0), (0,20), (10,10), what is the maximum of P = 8x + 12y?
+    Correct answer: $240 at (0, 20)
+
+27. [9.9] A resource limit of 100 machine hours with 2 hours per x and 1.5 hours per y gives what constraint?
+    Correct answer: 2x + 1.5y ≤ 100

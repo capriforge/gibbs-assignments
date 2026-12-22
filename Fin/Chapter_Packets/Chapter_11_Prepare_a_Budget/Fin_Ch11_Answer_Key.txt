@@ -1,0 +1,107 @@
+Fin · Chapter 11 — Prepare a Budget
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Fin_Ch11_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 11.1 · Utility Expenses
+========================================================================
+Bell Work: 6 kWh; $0.84
+Group Problem 1: 9 kWh; $1.44
+Group Problem 2: Yearly saving $126; 10 years
+Independent Problem 1: 118 ccf; $123.90
+Independent Problem 2: 22.5 kWh; $2.70
+Independent Problem 3: $260 per month; owe $240
+Exit Ticket: 5 kWh; $0.75
+
+========================================================================
+SECTION 11.2 · Electronic Utilities
+========================================================================
+Bell Work: $55.00
+Group Problem 1: $20 per month
+Group Problem 2: C(x) = 30 if x ≤ 120; 30 + 0.25(x − 120) if x > 120; $37.50
+Independent Problem 1: $90.00
+Independent Problem 2: Yes; 20/30 ≈ 67%, so 70% used is faster.
+Independent Problem 3: Bundle $165; savings $0 per month
+Exit Ticket: $48.00
+
+========================================================================
+SECTION 11.3 · Charting a Budget
+========================================================================
+Bell Work: $560
+Group Problem 1: Rent 90°, $900; food 72°, $720; savings 36°, $360.
+Group Problem 2: 3x + 5y = 60; y = 6
+Independent Problem 1: $800
+Independent Problem 2: x + 3y = 90; y-intercept 30 cups of $3 coffee.
+Independent Problem 3: A line graph.
+Exit Ticket: $500
+
+========================================================================
+SECTION 11.4 · Cash Flow and Budgeting
+========================================================================
+Bell Work: +$220 per month
+Group Problem 1: $94,000
+Group Problem 2: $120 per month; $1,440 per year
+Independent Problem 1: $700 positive cash flow
+Independent Problem 2: $145,000
+Independent Problem 3: 20%
+Exit Ticket: $900 per month; $10,800 per year
+
+========================================================================
+SECTION 11.5 · Budget Matrices
+========================================================================
+Bell Work: 2 × 2; C₂₁ = 5
+Group Problem 1: [[500, 600], [270, 280]]
+Group Problem 2: [[4, 10], [10, 20]]
+Independent Problem 1: 2 × 3; d₂₃ = 8
+Independent Problem 2: 3A = [[9, 6], [3, 12]]; A − A = zero matrix.
+Independent Problem 3: [[$125], [$160]]
+Exit Ticket: [[6, 6], [5, 1]]
+
+========================================================================
+HOMEWORK QUESTION BANK — 15 questions
+File: Fin_Ch11_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [11.1] A water meter read 4,286 ccf last month and 4,312 ccf this month. How much water was used?
+    Correct answer: 26 ccf
+
+02. [11.1] A 200-watt fan runs for 10 hours at $0.15 per kWh. What is the cost?
+    Correct answer: $0.30
+
+03. [11.1] An old dryer costs $600 per year to run. A new dryer costs $1,200 and saves 25% per year. How many years until it pays for itself?
+    Correct answer: 8 years
+
+04. [11.2] A plan costs $65 per month and includes 8 GB. Extra data is $10 per GB or part thereof. What is the bill for 8.2 GB?
+    Correct answer: $75
+
+05. [11.2] Which statement best compares data use on day 15 of a 30-day cycle?
+    Correct answer: Using more than 50% of the allowance means on pace to go over.
+
+06. [11.2] A bundle costs $140 per month. Separate cable and internet cost $95 and $60 per month. What is the monthly savings?
+    Correct answer: $15
+
+07. [11.3] A $3,000 monthly budget has a 90° sector for transportation. How much is budgeted for transportation?
+    Correct answer: $750
+
+08. [11.3] What is the central angle for a category that is 15% of a monthly budget?
+    Correct answer: 54°
+
+09. [11.3] A budget line is 2x + 5y = 100. What is the maximum number of y-items when no x-items are bought?
+    Correct answer: 20
+
+10. [11.4] A household has assets of $220,000 and liabilities of $85,000. What is its net worth?
+    Correct answer: $135,000
+
+11. [11.4] Monthly debt payments are $600 and gross monthly income is $3,000. What is the debt-to-income ratio?
+    Correct answer: 20%
+
+12. [11.4] A yearly expense is $1,800. What is its prorated monthly amount?
+    Correct answer: $150
+
+13. [11.5] What are the dimensions of [[1, 2, 3], [4, 5, 6]]?
+    Correct answer: 2 × 3
+
+14. [11.5] A = [[1, 3], [2, 4]]. What is 2A?
+    Correct answer: [[2, 6], [4, 8]]
+
+15. [11.5] A = [[2, 1]] and B = [[3], [4]]. What is AB?
+    Correct answer: [[10]]

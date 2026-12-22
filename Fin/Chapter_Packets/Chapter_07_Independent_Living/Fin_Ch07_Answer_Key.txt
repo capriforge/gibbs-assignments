@@ -1,0 +1,147 @@
+Fin · Chapter 7 — Independent Living
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Fin_Ch07_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 7.1 · Finding a Place to Live
+========================================================================
+Bell Work: $1,260
+Group Problem 1: No; 31.1% of gross income.
+Group Problem 2: $5,656
+Independent Problem 1: $2,460.51, about $2,461
+Independent Problem 2: $2,053.84
+Independent Problem 3: $1,693.91
+Exit Ticket: $960; no, $1,000 is above 30%.
+
+========================================================================
+SECTION 7.2 · Reading a Floor Plan
+========================================================================
+Bell Work: 1,612 ft³
+Group Problem 1: 4 7/8 inches (4.875 in.)
+Group Problem 2: 343 square units
+Independent Problem 1: a = 176/x units
+Independent Problem 2: About 311 sq ft
+Independent Problem 3: About 7,000 BTUs
+Exit Ticket: About 6,000 BTUs
+
+========================================================================
+SECTION 7.3 · Mortgage Application Process
+========================================================================
+Bell Work: $6,000
+Group Problem 1: $1,875
+Group Problem 2: 21%; yes, under 28%.
+Independent Problem 1: $1,525
+Independent Problem 2: About $45,096
+Independent Problem 3: About 28.7%; yes, under 36%.
+Exit Ticket: 25%; yes.
+
+========================================================================
+SECTION 7.4 · Purchasing a Home
+========================================================================
+Bell Work: $585
+Group Problem 1: $5,000 to $15,000
+Group Problem 2: Interest $900.00; principal $179.19; ending balance $179,820.81.
+Independent Problem 1: $789.04
+Independent Problem 2: Interest $1,200; principal $238.92; ending balance $239,761.08.
+Independent Problem 3: $398.65 principal; ending balance $299,601.35.
+Exit Ticket: $600 interest; $119.46 principal.
+
+========================================================================
+SECTION 7.5 · Mortgage Points
+========================================================================
+Bell Work: $4,000; 6.25%
+Group Problem 1: $12,000; 6.625%
+Group Problem 2: 80 months; 5 years no, 10 years yes.
+Independent Problem 1: $15,000; 6.875%
+Independent Problem 2: 50 months; $17,100 total savings.
+Independent Problem 3: 2 points; 7.03%
+Exit Ticket: $3,000; 6.2%; 75 months.
+
+========================================================================
+SECTION 7.6 · Rentals, Condominiums, and Cooperatives
+========================================================================
+Bell Work: 1.5%
+Group Problem 1: $1,920
+Group Problem 2: y = 1,500(1.03)^x; $1,738.91
+Independent Problem 1: $2,592
+Independent Problem 2: 1.5%
+Independent Problem 3: $30,000
+Exit Ticket: y = 2,000(1.04)^x; $2,249.73
+
+========================================================================
+SECTION 7.7 · Home Maintenance and Improvement
+========================================================================
+Bell Work: 10 ft
+Group Problem 1: 25 ft
+Group Problem 2: 1/12; yes; about 5°.
+Independent Problem 1: Yes; 19/12.
+Independent Problem 2: About 70 ft.
+Independent Problem 3: $2,289.60
+Exit Ticket: 15; about 37°.
+
+========================================================================
+HOMEWORK QUESTION BANK — 21 questions
+File: Fin_Ch07_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [7.1] Lena earns $4,800 per month before taxes. What is the maximum monthly rent under the 30% guideline?
+    Correct answer: $1,440
+
+02. [7.1] An apartment rents for $1,200 per month. The tenant pays a $100 application fee, one month security deposit, last month rent, and a 6% broker fee on one year's rent. What is the total cash due at signing?
+    Correct answer: $3,364
+
+03. [7.1] A rent regression line is y = 0.85x + 950, where x is square feet. What is the predicted rent for 1,000 square feet?
+    Correct answer: $1,800
+
+04. [7.2] What is the area of a 15 ft by 12 ft rectangular floor?
+    Correct answer: 180 sq ft
+
+05. [7.2] A regular octagon has side length 9 ft and apothem 10.9 ft. What is its area, to the nearest tenth?
+    Correct answer: 392.4 sq ft
+
+06. [7.2] A figure fits in a 20 ft by 20 ft square. Of 2,000 random points, 910 land inside the figure. What is its estimated area?
+    Correct answer: 182 sq ft
+
+07. [7.3] A home has an assessed value of $300,000. The property tax rate is 2.1%. What is the annual property tax?
+    Correct answer: $6,300
+
+08. [7.3] A borrower takes a $150,000, 30-year mortgage at 6% APR. What is the monthly payment, to the nearest cent?
+    Correct answer: $899.33
+
+09. [7.3] A borrower has monthly gross income of $5,500. What is the maximum monthly housing payment allowed by the 28% front-end guideline?
+    Correct answer: $1,540
+
+10. [7.4] A $292,000 loan at 7.3% APR closes on the 24th of a 30-day month. What is the prepaid interest?
+    Correct answer: $350.40
+
+11. [7.4] A home costs $180,000. Estimated closing costs are 2% to 6% of the price. What range is expected?
+    Correct answer: $3,600 to $10,800
+
+12. [7.4] A mortgage starts with a balance of $150,000 and a monthly rate of 0.5%. The payment is $950. What is the ending balance after the first payment?
+    Correct answer: $149,800
+
+13. [7.5] What is the cost of 2 mortgage points on a $250,000 loan?
+    Correct answer: $5,000
+
+14. [7.5] A $400,000 loan has a 7.0% APR. Three points each lower the rate by 0.125%. What is the new APR?
+    Correct answer: 6.625%
+
+15. [7.5] A borrower pays $5,400 for points and saves $60 per month. In how many months is the breakeven point?
+    Correct answer: 90 months
+
+16. [7.6] A co-op has 50,000 shares. A resident owns 750 shares. What percent of the co-op does the resident own?
+    Correct answer: 1.5%
+
+17. [7.6] A monthly maintenance fee is $650. 22% of the fee pays property taxes. What is the annual property tax portion?
+    Correct answer: $1,716
+
+18. [7.6] A home has a market value of $320,000 and a mortgage balance of $245,000. What is the owner's equity?
+    Correct answer: $75,000
+
+19. [7.7] A right triangle has legs 7 and 24. What is the hypotenuse?
+    Correct answer: 25
+
+20. [7.7] A pole is 30 ft tall. A point on the ground is 40 ft from the base. What is the angle of elevation to the top, to the nearest degree?
+    Correct answer: 37°
+
+21. [7.7] A roof has rise 8 ft and run 12 ft. What is the pitch?
+    Correct answer: 2/3

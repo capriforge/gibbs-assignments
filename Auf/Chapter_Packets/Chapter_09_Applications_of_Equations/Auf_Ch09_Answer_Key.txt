@@ -1,0 +1,87 @@
+Auf · Chapter 9 — Applications of Equations
+IN-CLASS ASSIGNMENT ANSWER KEY
+File: Auf_Ch09_In_Class_Assignment.pdf
+
+========================================================================
+SECTION 9.1 · First-Degree Equations and Formulas
+========================================================================
+Bell Work: x = 11
+Group Problem 1: y = 1/2
+Group Problem 2: t = (P − S) ÷ (Sr)
+Independent Problem 1: x = 7
+Independent Problem 2: x = 9.5
+Independent Problem 3: a = F ÷ (km)
+Exit Ticket: x = 7
+
+========================================================================
+SECTION 9.2 · Rate, Ratio, and Proportion
+========================================================================
+Bell Work: $32.60 per hour
+Group Problem 1: 28-ounce jar: about $0.14 per ounce
+Group Problem 2: About 20.4 gallons
+Independent Problem 1: 3,529 pounds
+Independent Problem 2: 1/8 (or 1 to 8)
+Independent Problem 3: About 49.2 feet
+Exit Ticket: 22.5 miles per gallon
+
+========================================================================
+SECTION 9.3 · Percent
+========================================================================
+Bell Work: 0.065
+Group Problem 1: About 1,703 square feet
+Group Problem 2: 71.0%
+Independent Problem 1: 85.7%
+Independent Problem 2: 500 shots
+Independent Problem 3: 74.0%
+Exit Ticket: $43.60
+
+========================================================================
+SECTION 9.4 · Second-Degree Equations
+========================================================================
+Bell Work: x = 4 or x = −6
+Group Problem 1: x = 1 or x = 2
+Group Problem 2: x ≈ 1.26 or x ≈ −0.93
+Independent Problem 1: x = 0 or x = 32
+Independent Problem 2: x = 1/7
+Independent Problem 3: t = 1 second and t = 2 seconds
+Exit Ticket: x = 2 or x = 3
+
+========================================================================
+HOMEWORK QUESTION BANK — 12 questions
+File: Auf_Ch09_Homework_QTI.zip (import into Canvas as a Classic Quiz)
+========================================================================
+01. [9.1] Solve 2x − 7 = x + 4.
+    Correct answer: x = 11
+
+02. [9.1] Solve the literal equation P = S + Srt for t.
+    Correct answer: t = (P − S) ÷ (Sr)
+
+03. [9.1] Which first step is best for solving x/3 + (x − 2)/2 = 5?
+    Correct answer: Multiply both sides by 6.
+
+04. [9.2] A car travels 135 miles on 6 gallons of gasoline. What is the unit rate?
+    Correct answer: 22.5 miles per gallon
+
+05. [9.2] Solve the proportion 5/8 = x/24.
+    Correct answer: x = 15
+
+06. [9.2] In the proportion a/b = c/d, which terms are the means?
+    Correct answer: b and c
+
+07. [9.3] Write 0.059 as a percent.
+    Correct answer: 5.9%
+
+08. [9.3] 30 is 15% of what number?
+    Correct answer: 200
+
+09. [9.3] A price increases from $80 to $92. What is the percent increase?
+    Correct answer: 15%
+
+10. [9.4] Which is the standard form of 3x² = 5x + 2?
+    Correct answer: 3x² − 5x − 2 = 0
+
+11. [9.4] Solve x² − 7x + 12 = 0 by factoring.
+    Correct answer: x = 3 or x = 4
+
+12. [9.4] Using the quadratic formula on 2x² − 4x + 1 = 0 gives which expression?
+    Correct answer: (4 ± √8) ÷ 4
