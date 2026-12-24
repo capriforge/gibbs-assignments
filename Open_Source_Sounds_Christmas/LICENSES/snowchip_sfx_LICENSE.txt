@@ -1,0 +1,7 @@
+Snowchip SFX - CC0 1.0 Universal (Public Domain Dedication)
+
+To the extent possible under law, the author has waived all copyright and
+related or neighboring rights to these sound effects and to synth.py.
+Use them in commercial or free games, videos, apps, jams - no credit required
+(a credit or link is appreciated but never needed).
+https://creativecommons.org/publicdomain/zero/1.0/
