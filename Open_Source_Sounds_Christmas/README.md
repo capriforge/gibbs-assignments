@@ -67,10 +67,10 @@ The Christmas Soundboard picks are the clips from that project that are CC0 1.0 
 - `xmas_bell_` = church bells, sleigh bells, handbells, jingles, wind chimes
 - `xmas_carol_` = short carols by choirs and bands
 - `xmas_santa_`, `xmas_voice_`, `xmas_kid_`, `xmas_elf_`, `xmas_stnick_` = voices, ho ho ho, elves, Saint Nicholas
-- `xmas_winter_` = snow footsteps, snowballs, ice, reindeer
+- `xmas_winter_` = snow footsteps, snowballs, ice, icicles
 - `xmas_fire_` = fireplace and candle sounds
 - `xmas_gift_`, `xmas_party_`, `xmas_magic_`, `xmas_door_`, `xmas_reindeer_` = presents, crackers and cheers, sparkles, doors, animals
-- `xmas_music_` = music box carol, fireplace loops, crowd ambience
+- `xmas_music_` = music box carol, fireplace loops, choir carols
 - `snowchip_` = 140 winter 8-bit game sounds and jingles (UI, pickups, snow, snowballs, jingles)
 - `oga_` = OpenGameArt CC0 sounds: bell dings, snow footsteps (dry, wet, snow shoes, gravel, gravel and ice), fire loops, toy xylophone
 
