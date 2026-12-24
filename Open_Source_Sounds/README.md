@@ -4,7 +4,7 @@ Free sound effects for mobile games, Steam games, and web games. Every file here
 - **Yes.** CC0 allows commercial use, modification, and redistribution.
 - **No credit is required.** You may credit Kenney (kenney.nl) if you want, but you do not have to.
 - You may bundle, edit, and ship these sounds inside a paid or free game on mobile, Steam, or the web.
-- Do not resell the sound files by themselves as a sound pack.
+- You can edit, remix, and share them freely.
 - The original license file from each pack is in `LICENSES/`.
 ## Folder layout
 - `By_Length/` - ready-to-use sounds, renamed with plain names and grouped by length.
