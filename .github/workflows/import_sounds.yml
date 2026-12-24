@@ -1,0 +1,27 @@
+name: Import open source sounds
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import-sounds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and unzip
+        run: |
+          curl -fsSL --retry 3 -o /tmp/open_source_sounds.zip "https://tmpfiles.org/dl/1798100092.a2cd03eebdbfd6d9/wbA8mLQkI7nx/open_source_sounds.zip"
+          unzip -q -o /tmp/open_source_sounds.zip -d .
+          test -f Open_Source_Sounds/README.md
+          echo "organized oggs: $(find Open_Source_Sounds/By_Length -name '*.ogg' | wc -l)"
+          echo "all oggs: $(find Open_Source_Sounds -name '*.ogg' | wc -l)"
+          sha256sum Open_Source_Sounds/README.md Open_Source_Sounds/SOUND_INDEX.csv
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Open_Source_Sounds
+          git commit -m "Add CC0 open-source game sound library organized by length"
+          git push origin HEAD:main
